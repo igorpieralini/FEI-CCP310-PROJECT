@@ -1,86 +1,156 @@
-# Projeto de Experiência do Usuário
 
-Projeto apresentado ao Centro Universitário [FEI](https://portal.fei.edu.br/), como parte dos requisitos necessários para aprovação na disciplina de Experiência do Usuário (CCP310) do curso de Ciencia da Computação, orientado pelo Prof. Dr. [Fagner de Assis Moura Pimentel](http://lattes.cnpq.br/6747210702910392).
+# Plataforma de Acompanhamento de Leitura
 
-Este projeto é desenvolvido pelos seguintes alunos:
+<sub>Projeto acadêmico · Experiência do Usuário e Front-End (CCP310) · Centro Universitário FEI</sub>
 
-- Gabriel Rocha de Lima
-- Matheus Felix Nogueira
-- Igor Marques Pieralini
+<br/>
 
-## Conhecendo o problema
+Plataforma para registro e acompanhamento de obras literárias. Permite organizar livros, registrar o progresso de leitura, acompanhar hábitos e metas, consultar o histórico e receber recomendações de novas obras conforme as preferências do usuário.
 
-Sobre o produto ou serviço que seu grupo está desenvolvendo, responda:
-- Apresente uma breve descrição.
+<br/>
 
+**Orientador:** Prof. Dr. [Fagner de Assis Moura Pimentel](http://lattes.cnpq.br/6747210702910392)
 
-     O projeto consiste no desenvolvimento de uma plataforma para registro e acompanhamento de obras literárias lidas. O sistema permitirá que os usuários cadastrem seus livros, registrem seu progresso de leitura, organizem suas obras e acompanhem seus hábitos e metas de leitura.
+**Integrantes:** Gabriel Rocha de Lima · Matheus Felix Nogueira · Igor Marques Pieralini
 
-- Apresente o objetivo. 
+<br/>
 
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=000000&height=1" alt=""/>
 
-    O objetivo da plataforma é facilitar a organização e o acompanhamento das leituras dos usuários, permitindo registrar livros lidos, acompanhar o progresso das leituras, definir metas e receber recomendações de novas obras de acordo com suas preferências.
+<br/>
 
-- Apresente o usuário final.
+<div align="center">
 
+### <samp>// objetivo</samp>
 
-    O usuário final será composto principalmente por leitores que desejam organizar suas leituras, acompanhar seu progresso e descobrir novos livros. A plataforma pode ser utilizada tanto por leitores iniciantes quanto por pessoas que possuem o hábito frequente de leitura.
+<br/>
 
-- Apresente os principais benefícios para o usuários.
+Facilitar a organização e o acompanhamento das leituras, permitindo registrar livros, monitorar o progresso, definir metas e descobrir novas obras de acordo com as preferências de cada usuário.
 
+<br/>
 
-    Os principais benefícios são:
+Destinada a leitores iniciantes e frequentes que desejam organizar suas leituras, acompanhar seu desempenho e desenvolver o hábito de leitura.
 
-    - Organização dos livros lidos e em andamento;
-    - Acompanhamento do progresso das leituras;
-    - Definição e acompanhamento de metas de leitura;
-    - Recomendações de livros de acordo com as preferências do usuário;
-    - Facilidade para consultar o histórico de leituras;
-    - Incentivo à criação e manutenção do hábito de leitura.
-    
-- Apresente as funcionalidades.
+</div>
 
+<br/>
 
-    A plataforma contará com as seguintes funcionalidades principais:
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=000000&height=1" alt=""/>
 
-    - Cadastro de usuários, com informações e preferências de leitura;
-    - Cadastro e registro de livros lidos;
-    - Registro do progresso de leitura;
-    - Organização dos livros por status, como "Lendo", "Lido" e "Quero ler";
-    - Dashboard para visualizar informações sobre as leituras;
-    - Recomendações de livros com base nas preferências do usuário;
-    - Criação de metas de leitura;
-    - Acompanhamento do desempenho e histórico de leituras.
+<br/>
 
-- Apresente as tecnologias e ferramentas computacionais utilizadas.
+<div align="center">
 
-    
-- Apresente o contexto de uso.
+### <samp>// funcionalidades</samp>
 
+<br/>
 
-    A plataforma será utilizada por leitores que desejam organizar e acompanhar suas atividades de leitura. O usuário poderá acessar o sistema pelo computador ou dispositivo móvel, cadastrar seus livros, atualizar o progresso, definir metas e consultar recomendações.
+<samp>Cadastro de usuários &bull; Cadastro de livros &bull; Preferências de leitura</samp>
 
-    Por exemplo, um usuário que esteja lendo um livro poderá cadastrá-lo na plataforma e informar seu progresso. Conforme avançar na leitura, poderá atualizar a quantidade de páginas lidas. O sistema poderá apresentar essas informações em um dashboard e auxiliar o usuário a acompanhar suas metas e descobrir novas obras.
+<br/><br/>
 
-## Desenvolvimento
+<samp>Progresso de leitura &bull; Organização por status &bull; Histórico de leituras</samp>
 
-### Descoberta
-- [Análise de Concorrência](docs/1_concorrencia.md)
-- [Pesquisa e Coleta de Dados com Usuários](docs/2_pesquisa_usuarios.md)
-- [Perfil do Usuário](docs/3_perfil_usuario.md)
-- [Personas](docs/4_personas.md)
-- [Cenário de Análise/Problema](docs/5_cenarios.md)
+<br/><br/>
 
-### Definição
-- [Análise de Tarefas](docs/6_analise_tarefas.md)
-- [Requisitos de UX e Metas de Usabilidade](docs/7_requisitos_ux.md)
-- [Arquitetura de Informação e Fluxo do Usuário](docs/8_arquitetura_fluxo.md)
+<samp>Dashboard &bull; Metas de leitura &bull; Recomendações de livros</samp>
 
-### Prototipação
-- [Prototipação em Papel](docs/9_prototipacao_papel.md)
-- [Prototipação de Alta Fidelidade (FIGMA)](docs/10_prototipacao_figma.md)
+</div>
 
-### Avaliação
-- [Planejamento da Avaliação](docs/11_planejamento_avaliacao.md)
-- [Avaliação de Usabilidade através de Inspeção Heurística](docs/12_heuristica.md)
-- [Teste de Usabilidade com Observação do Usuário](docs/13_teste_usabilidade.md)
+<br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=000000&height=1" alt=""/>
+
+<br/>
+
+<div align="center">
+
+### <samp>// experiência do usuário</samp>
+
+<br/>
+
+**Organização**
+
+Gerenciamento das obras por status: `Lendo` · `Lido` · `Quero ler`
+
+<br/>
+
+**Acompanhamento**
+
+Atualização de páginas lidas, visualização do progresso e acompanhamento das metas no dashboard.
+
+<br/>
+
+**Descoberta**
+
+Recomendações de livros de acordo com as preferências e o histórico do usuário.
+
+<br/>
+
+**Acessibilidade de uso**
+
+Acesso à plataforma pelo computador ou dispositivo móvel.
+
+</div>
+
+<br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=000000&height=1" alt=""/>
+
+<br/>
+
+<div align="center">
+
+### <samp>// desenvolvimento</samp>
+
+<br/>
+
+**01 · Descoberta**
+
+[Análise de Concorrência](docs/1_concorrencia.md) · [Pesquisa com Usuários](docs/2_pesquisa_usuarios.md) · [Perfil do Usuário](docs/3_perfil_usuario.md)
+
+[Personas](docs/4_personas.md) · [Cenários de Análise](docs/5_cenarios.md)
+
+<br/>
+
+**02 · Definição**
+
+[Análise de Tarefas](docs/6_analise_tarefas.md) · [Requisitos de UX e Metas de Usabilidade](docs/7_requisitos_ux.md)
+
+[Arquitetura de Informação e Fluxo do Usuário](docs/8_arquitetura_fluxo.md)
+
+<br/>
+
+**03 · Prototipação**
+
+[Prototipação em Papel](docs/9_prototipacao_papel.md) · [Prototipação de Alta Fidelidade — Figma](docs/10_prototipacao_figma.md)
+
+<br/>
+
+**04 · Avaliação**
+
+[Planejamento da Avaliação](docs/11_planejamento_avaliacao.md)
+
+[Inspeção Heurística](docs/12_heuristica.md) · [Teste de Usabilidade com Observação do Usuário](docs/13_teste_usabilidade.md)
+
+</div>
+
+<br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=000000&height=1" alt=""/>
+
+<br/>
+
+<div align="center">
+
+### <samp>// contexto de uso</samp>
+
+<br/>
+
+O usuário pode cadastrar um livro, informar a quantidade de páginas lidas e atualizar seu progresso conforme avança na leitura.
+
+<br/>
+
+As informações são apresentadas em um dashboard, permitindo acompanhar metas, consultar o histórico de leituras e descobrir novas obras.
+
+</div>
